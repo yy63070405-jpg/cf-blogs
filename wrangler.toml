@@ -4,7 +4,7 @@ compatibility_date = "2024-01-01"
 
 [[kv_namespaces]]
 binding = "BLOG_KV"
-id = "ee0a4f0df6b94c41911ad0cd62add03a"
+id = ""
 
 [[r2_buckets]]
 binding = "IMG_BUCKET"
